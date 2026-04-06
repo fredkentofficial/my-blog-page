@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my first web page</title>
+    <h1>welcome to my web page</h1>
+</head>
+<style>
+    body {
+        background-color: rgb(243, 5, 211);
+    }
+
+    nav {
+
+        background: green;
+        padding: 9px;
+        margin: 1px;
+        border-radius: 50px;
+    }
+
+    .circle {
+        width: 50px;
+        height: 50px;
+        background-color: rgb(230, 224, 224);
+        border-radius: 50%;
+    }
+
+    nav a {
+        color: rgb(247, 3, 125);
+        text-decoration: none;
+        font-size: larger;
+        padding: 100px;
+        border-radius: 50px;
+        color: blue;
+        circle: hover;
+        background-color: red;
+        border-radius: 50%;
+        width: 10px;
+        height: 10px;
+        padding: 10px;
+        margin: 50px;
+    }
+
+    nav :hover {
+        color: #000;
+    }
+
+
+    footer {
+        background-color: green;
+        padding: 50px;
+    }
+
+    form {
+        border: 2px solid rgb(248, 5, 5);
+        padding: 10px;
+        margin: 10px;
+        border-radius: 50px;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+
+        input {
+            color: red;
+            padding: 10px;
+            margin: 10px;
+            border-radius: 50px;
+            border: 2px red;
+            justify-content: center;
+        }
+
+
+        input {
+            color: rgb(247, 4, 4);
+            padding: 10px;
+            margin: 10px;
+            border-radius: 50px;
+            border: 2px solid rgb(248, 5, 5);
+            justify-content: center;
+        }
+
+        textarea {
+            color: rgb(247, 6, 6);
+            padding: 10px;
+            margin: 10px;
+            border-radius: 50px;
+            border: 2px solid rgb(248, 5, 17);
+
+            submit button {
+                color: rgb(247, 4, 4);
+                padding: 10px;
+                margin: 10px;
+                border-radius: 50px;
+                border: 2px solid rgb(248, 5, 5);
+                justify-content: center;
+            }
+        }
+    }
+</style>
+
+<body>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+        <a href="#">Services</a>
+    </nav>
+    <section>
+        <h2>my details</h2>
+        <p> I am a student of computer science ,from wakiso district,uganda</p>
+        <p> i am a hard working student</p>
+    </section>
+    <b>my skills</b>
+    <ul>
+        <li>html</li>
+        <li>css</li>
+        <li>javascript</li>
+    </ul>
+    <b>my hobbies</b>
+    <ol>
+        <li>reading</li>
+        <li>watching movies</li>
+        <li>playing football</li>
+    </ol>
+    <b><u>Types of food that i enjoy</u></b>
+
+    <ul>
+        <li>Protein
+            <ul>
+                <li>chicken</li>
+                <li>fish</li>
+                <li>beef</li>
+            </ul>
+        </li>
+        <li>Carbohydrates
+            <ul>
+                <li>rice</li>
+                <li>potato</li>
+                <li>ugali</li>
+            </ul>
+        </li>
+    </ul>
+    <p>This is the guy who enjoys the above meals</p>
+    <br>
+    <img src="IMG-20250802-WA0154.jpg" width="200px" height="200px" alt=""> <img src="IMG-20250802-WA0119.jpg"
+        width="200px" height="200px" alt=""> <img src="file_00000000e454720ab15b8eef9ece3439.png" width="200px"
+        height="200px" alt="">
+    <br>
+    <p>my favorite songs</p>
+    <audio controls width="200px" height="200px" muted>
+        <source src="Sia_-_Unstoppable__Lyrics_(128k).mp3" type="audio/mpeg">
+    </audio>
+    <br>
+    <p>my favorite video</p>
+    <video width="640px" height="360px" controls autoplay muted
+        src="Sophie_B._Hawkins_-_As_I_Lay_Me_Down(360p).mp4"></video>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/nfSaUZgGxMU?si=xPbJf-CAJtBIOogU"
+        title="YouTube video player" frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <br>
+    <br>
+    <b><u>my registration form</u></b>
+    <form action="post">
+        <label for="name">name</label>
+        <input type="text" id="name" name="name" placeholder="enter your name">
+        <br>
+        <label for="email">email</label>
+        <input type="email" id="email" name="email" placeholder="enter your email">
+        <br>
+        <label for="password">password</label>
+        <input type="password" id="password" name="password" placeholder="enter your password">
+        <br>
+        <label for="phone">phone</label>
+        <input type="number" id="phone" name="phone" placeholder="enter your phone">
+        <br>
+        <label for="address">address</label>
+        <input type="text" id="address" name="address" placeholder="enter your address">
+        <br>
+        <label for="city">city</label>
+        <input type="text" id="city" name="city" placeholder="enter your city">
+        <br>
+        <label for="country">country</label>
+        <input type="text" id="country" name="country" placeholder="enter your country">
+        <br>
+        <label for="message">message</label>
+        <textarea id="message" name="message" placeholder="enter your message"></textarea>
+        <br>
+        <input type="submit" value="submit" placeholder="submit">
+    </form>
+
+
+
+
+    <br>
+    <b>Terms used in computer programming</b>
+    <dl>
+        <dt>HTML</dt>
+        <dd>struture of a webpage</dd>
+        <dt>CSS</dt>
+        <dd>styling of a webpage</dd>
+    </dl>
+    <br>
+    <b><u>my education status</u></b>
+
+
+    <table border="2" solid black>
+        <thead>
+            <tr>
+                <th>year</th>
+                <th>level</th>
+                <th>school </th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>2010</td>
+                <td>nursery</td>
+                <td>victory infant</td>
+            </tr>
+            <tr>
+                <td>2013</td>
+                <td>primary</td>
+                <td>kingdom junior</td>
+            </tr>
+            <tr>
+                <td>2020</td>
+                <td>secondary</td>
+                <td>buwambo seed</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="3">end of table</td>
+            </tr>
+        </tfoot>
+    </table>
+    <br>
+
+
+    <br>
+    <hr>
+
+    <footer>&copy; 2026 my webpage</footer>
+
+
+
+</body>
+
+</html>
